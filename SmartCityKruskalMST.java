@@ -1,4 +1,4 @@
-public import java.util.*;
+import java.util.*;
 
 class Edge implements Comparable<Edge> {
     char source, destination;
@@ -113,6 +113,4 @@ public class SmartCityKruskalMST {
 
         System.out.println("\nTotal Construction Cost = " + totalCost);
     }
-} {
-    
 }
