@@ -8,8 +8,6 @@ Kruskal’s algorithm considers cheaper roads first. Union–find detects when a
 
 ## Run with a JDK
 
-If the first line starts with `public import`, remove `public` before compiling.
-
 From the repository root, compile and run [the example](SmartCityKruskalMST.java).
 
 ```sh
